@@ -3,185 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kebijakan Privasi – Kasir100</title>
-<meta name="description" content="Kebijakan privasi aplikasi kasir gratis yang menampilkan iklan.">
+<title>Kebijakan Privasi – StrukKu</title>
+<meta name="description" content="Kebijakan privasi StrukKu: Catat Belanja.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F5F7F8; --card:#FFFFFF; --ink:#1B2430; --muted:#5A6676; --line:#D5DBE1;
-  --accent:#0F766E; --accent-soft:#DDF3EF; --ad:#FFF1CC; --ad-ink:#6B4A00; --ph:#FDE2E2; --ph-ink:#8A1C1C;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#12171D; --card:#1A2129; --ink:#E7ECF1; --muted:#9AA7B5; --line:#2E3946;
-    --accent:#4FD1C0; --accent-soft:#17332F; --ad:#3A2E10; --ad-ink:#F5D98A; --ph:#4A2424; --ph-ink:#FFB4B4;
-    color-scheme:dark;
-  }
-}
+:root{--bg:#F8F5F7;--card:#FFF;--ink:#241B22;--muted:#6B5A66;--line:#E0D5DC;--accent:#7A2E5D;--soft:#F3E4EE;--ad:#FFF1CC;--ad-ink:#6B4A00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#171216;--card:#211A20;--ink:#F0E8ED;--muted:#B3A2AD;--line:#403340;--accent:#E59AC6;--soft:#35212E;--ad:#3A2E10;--ad-ink:#F5D98A;color-scheme:dark}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
-  font:400 16px/1.7 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
-}
-main{max-width:720px; margin:0 auto; padding:40px 20px 64px}
-h1{font-size:clamp(1.7rem,5vw,2.3rem); line-height:1.2; margin:0 0 8px; font-weight:600}
-h2{font-size:1.2rem; margin:40px 0 8px; font-weight:600}
-h3{font-size:1rem; margin:20px 0 4px; font-weight:600}
-p,ul{margin:8px 0}
-ul{padding-left:1.2rem}
-li{margin:4px 0}
-a{color:var(--accent)}
-a:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
-.meta{color:var(--muted); margin:0 0 28px}
-.ph{background:var(--ph); color:var(--ph-ink); padding:0 4px; border-radius:3px}
-
-/* Ringkasan bergaya struk */
-.receipt{
-  background:var(--card); border:1px solid var(--line); border-radius:6px;
-  padding:20px 22px; margin:24px 0 8px; font-variant-numeric:tabular-nums;
-}
-.receipt h2{margin:0 0 12px; font-size:1.05rem; text-align:center}
-.receipt .row{
-  display:flex; justify-content:space-between; gap:16px;
-  padding:9px 0; border-top:1px dashed var(--line);
-}
-.receipt .row span:first-child{color:var(--muted)}
-.receipt .row span:last-child{font-weight:500; text-align:right}
-.receipt .yes{color:var(--accent)}
-
-.ads{
-  background:var(--ad); color:var(--ad-ink); border-radius:6px;
-  padding:14px 16px; margin:16px 0;
-}
-.ads strong{font-weight:600}
-.note{border-left:3px solid var(--accent); background:var(--accent-soft); padding:10px 14px; border-radius:0 6px 6px 0; margin:16px 0}
-
-table{border-collapse:collapse; width:100%; font-size:.95rem}
-.scroll{overflow-x:auto}
-th,td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top}
-th{font-weight:600}
-footer{margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:0 0 8px;font-weight:600}
+h2{font-size:1.2rem;margin:40px 0 8px;font-weight:600}
+p,ul{margin:8px 0}ul{padding-left:1.2rem}li{margin:4px 0}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.meta{color:var(--muted);margin:0 0 28px}
+.receipt{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px 22px;margin:24px 0 8px}
+.receipt h2{margin:0 0 12px;font-size:1.05rem;text-align:center}
+.row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px dashed var(--line)}
+.row span:first-child{color:var(--muted)}
+.row span:last-child{font-weight:500;text-align:right}
+.ads{background:var(--ad);color:var(--ad-ink);border-radius:6px;padding:14px 16px;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
 <main>
   <h1>Kebijakan Privasi</h1>
-  <p class="meta">Kasir100 oleh Skeny Studio · Terakhir diperbarui: 22 Oktober 2026</p>
-
-  <p>Kasir100 adalah aplikasi kasir yang bisa dipakai gratis dan didukung iklan. Halaman ini menjelaskan data apa yang diproses, untuk apa, dan pilihan yang Anda miliki. Dengan memakai aplikasi, Anda menyetujui kebijakan ini.</p>
+  <p class="meta">StrukKu: Catat Belanja oleh Skeny Studio. Terakhir diperbarui: 29 Desember 2026</p>
+  <p>StrukKu adalah aplikasi gratis berisi iklan untuk mencatat belanja dari foto struk. Halaman ini menjelaskan data apa yang diproses, untuk apa, dan pilihan yang Anda miliki.</p>
 
   <section class="receipt" aria-label="Ringkasan">
     <h2>Ringkasan singkat</h2>
-    <div class="row"><span>Data produk, stok, dan transaksi</span><span>Disimpan di perangkat Anda</span></div>
-    <div class="row"><span>Biaya aplikasi</span><span>Gratis</span></div>
-    <div class="row"><span>Menampilkan iklan</span><span class="yes">Ya (Google AdMob)</span></div>
-    <div class="row"><span>Login akun Google</span><span>Opsional, untuk bebas iklan</span></div>
-    <div class="row"><span>Data toko dikirim ke jaringan iklan</span><span>Tidak</span></div>
+    <div class="row"><span>Catatan belanja dan anggaran</span><span>Disimpan di perangkat Anda</span></div>
+    <div class="row"><span>Pembacaan teks struk</span><span>Diproses di perangkat</span></div>
+    <div class="row"><span>Login akun</span><span>Tidak perlu</span></div>
+    <div class="row"><span>Menampilkan iklan</span><span>Ya (Google AdMob)</span></div>
+    <div class="row"><span>Isi struk dikirim ke jaringan iklan</span><span>Tidak</span></div>
     <div class="row"><span>Data Anda dijual</span><span>Tidak</span></div>
   </section>
 
-  <h2>1. Data yang Anda masukkan</h2>
-  <p>Saat memakai aplikasi, Anda dapat memasukkan data usaha seperti nama toko, daftar produk dan harga, stok, transaksi penjualan, data pelanggan, serta pengaturan struk dan printer.</p>
+  <h2>1. Data yang Anda catat</h2>
+  <p>Aplikasi memproses foto struk atau gambar galeri yang Anda pilih, nama toko, tanggal, nama barang, jumlah, harga, total, dan anggaran bulanan.</p>
   <ul>
-    <li>Data ini disimpan di database lokal pada perangkat Anda.</li>
-    <li>Kami tidak membaca atau menyalin data tersebut ke server kami, kecuali Anda mengaktifkan fitur yang memerlukannya <span class="ph">[sesuaikan: mis. sinkronisasi atau cadangan online, atau hapus bagian ini jika tidak ada]</span>.</li>
-    <li>Fitur ekspor (Excel atau PDF) membuat file di perangkat Anda. Ke mana file itu dibagikan sepenuhnya Anda yang menentukan.</li>
+    <li>Catatan belanja dan anggaran disimpan di perangkat Anda. Foto tidak disimpan ke riwayat belanja.</li>
+    <li>Kami tidak memiliki server untuk aplikasi ini dan tidak menerima foto maupun catatan belanja Anda.</li>
+    <li>Jika pencadangan Android aktif, data aplikasi dapat ikut dicadangkan ke akun Google Anda.</li>
   </ul>
 
-  <h2>2. Login akun Google (opsional)</h2>
-  <p>Aplikasi dapat dipakai tanpa login. Jika Anda ingin aplikasi bebas iklan, Anda dapat masuk dengan akun Google.</p>
-  <ul>
-    <li>Dari Google, kami menerima alamat email, nama, foto profil (jika ada), dan ID akun unik. Kami tidak menerima kata sandi Google Anda.</li>
-    <li>Data ini dipakai untuk mengenali akun Anda, memeriksa status bebas iklan, dan membantu bila Anda menghubungi dukungan.</li>
-    <li>Selama status bebas iklan aktif, aplikasi tidak menampilkan iklan.</li>
-    <li>Data akun disimpan di <span class="ph">[sesuaikan: server kami / Firebase Authentication, dan lokasi servernya]</span>.</li>
-    <li>Data transaksi dan produk toko Anda tetap tidak dikaitkan dengan akun ini kecuali Anda mengaktifkan fitur yang memerlukannya.</li>
-  </ul>
-  <p>Anda dapat keluar kapan saja lewat <span class="ph">[sesuaikan: nama menu di aplikasi]</span>. Untuk menghapus akun beserta datanya, gunakan menu hapus akun di aplikasi atau kirim permintaan ke skenystudio@gmail.com. Kami akan menghapusnya dalam <span class="ph">[30]</span> hari, kecuali data yang wajib disimpan menurut hukum.</p>
+  <h2>2. Pemindaian struk</h2>
+  <p>Aplikasi memakai Google ML Kit dan pemindai dokumen Google Play services. Gambar diproses di perangkat, tetapi layanan ini dapat mengirim data teknis dan statistik penggunaan ke Google.</p>
 
-  <h2>3. Iklan dan data yang dikumpulkan otomatis</h2>
-  <div class="ads"><strong>Aplikasi ini menampilkan iklan.</strong> Iklan disediakan oleh Google AdMob. Iklan ditampilkan di luar data toko Anda dan tidak dibuat dari isi transaksi atau daftar produk Anda.</div>
-  <p>Agar iklan dapat ditampilkan, diukur, dan dicegah dari penyalahgunaan, Google AdMob dan mitranya dapat mengumpulkan data dari perangkat Anda, antara lain:</p>
+  <h2>3. Iklan</h2>
+  <div class="ads"><strong>Aplikasi ini menampilkan iklan</strong> dari Google AdMob. Iklan tidak dibuat dari isi struk Anda.</div>
+  <p>AdMob dan mitranya dapat mengumpulkan:</p>
   <ul>
-    <li>ID iklan (Advertising ID) dan pengenal perangkat serupa;</li>
+    <li>ID iklan dan pengenal perangkat serupa;</li>
     <li>alamat IP dan perkiraan lokasi dari IP;</li>
-    <li>jenis perangkat, versi sistem operasi, bahasa, dan operator seluler;</li>
-    <li>interaksi dengan iklan, seperti tayangan dan klik;</li>
-    <li>data diagnostik dan kinerja aplikasi.</li>
+    <li>jenis perangkat, versi sistem operasi, dan bahasa;</li>
+    <li>interaksi dengan iklan serta data diagnostik.</li>
   </ul>
-  <p>Cara Google memakai data ini dijelaskan di <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cara Google menggunakan data dari situs atau aplikasi mitra</a> dan <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</p>
-
-  <h3>Pilihan Anda terkait iklan</h3>
-  <ul>
-    <li>Di Android, buka <em>Setelan › Google › Iklan</em> untuk mereset ID iklan atau menonaktifkan personalisasi iklan.</li>
-    <li>Jika Anda berada di wilayah yang mewajibkan persetujuan (misalnya Eropa), aplikasi menampilkan formulir persetujuan sebelum iklan dipersonalisasi. Anda bisa mengubah pilihan itu kapan saja <span class="ph">[sesuaikan: sebutkan menu pengaturan privasi di aplikasi, jika ada]</span>.</li>
-    <li>Menonaktifkan personalisasi tidak menghilangkan iklan, tetapi iklan yang tampil menjadi kurang relevan.</li>
-  </ul>
-  <p>Kami tidak mengendalikan isi iklan dari pihak ketiga. Jika Anda menemukan iklan yang tidak pantas, hubungi kami lewat kontak di bawah.</p>
+  <p>Selengkapnya: <a href="https://policies.google.com/technologies/partner-sites">cara Google memakai data dari aplikasi mitra</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
 
   <h2>4. Izin perangkat</h2>
-  <p class="note"><span class="ph">[Sesuaikan tabel ini dengan izin di AndroidManifest.xml aplikasi Anda]</span></p>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>Izin</th><th>Kegunaan</th></tr></thead>
-      <tbody>
-        <tr><td>Internet dan status jaringan</td><td>Menampilkan iklan dan menjalankan fitur yang butuh koneksi.</td></tr>
-        <tr><td>Jaringan lokal</td><td>Fitur server lokal, misalnya menghubungkan perangkat lain di toko yang sama.</td></tr>
-        <tr><td>Bluetooth</td><td>Menghubungkan printer struk.</td></tr>
-        <tr><td>Kamera</td><td>Memindai barcode produk.</td></tr>
-        <tr><td>Penyimpanan atau berbagi file</td><td>Mengekspor dan mengimpor laporan atau data produk.</td></tr>
-      </tbody>
-    </table>
-  </div>
+  <table>
+    <thead><tr><th>Izin</th><th>Kegunaan</th></tr></thead>
+    <tbody>
+      <tr><td>Internet dan status jaringan</td><td>Menampilkan iklan.</td></tr>
+      <tr><td>ID iklan</td><td>Penayangan dan pengukuran iklan.</td></tr>
+    </tbody>
+  </table>
 
-  <h2>5. Cara kami menggunakan informasi</h2>
+  <h2>5. Berbagi data</h2>
+  <p>Daftar belanja hanya dibagikan saat Anda menekan tombol bagikan dan memilih aplikasi tujuan, misalnya WhatsApp. Selain itu, data diproses oleh layanan Google yang disebut di atas, atau diungkapkan bila diwajibkan hukum.</p>
+
+  <h2>6. Pilihan dan penghapusan data</h2>
   <ul>
-    <li>Menjalankan fitur kasir yang Anda pilih;</li>
-    <li>menampilkan iklan agar aplikasi tetap gratis;</li>
-    <li>memperbaiki error dan meningkatkan kinerja;</li>
-    <li>memenuhi kewajiban hukum yang berlaku.</li>
+    <li>Hapus struk satu per satu dari tab Riwayat.</li>
+    <li>Hapus data lokal lewat <em>Setelan › Aplikasi › StrukKu › Penyimpanan › Hapus data</em>, atau copot aplikasi. Cadangan di akun Google diatur lewat pengaturan pencadangan.</li>
+    <li>Ubah persetujuan iklan lewat tombol “Pengaturan privasi iklan” jika tersedia di wilayah Anda.</li>
+    <li>Reset atau hapus ID iklan lewat <em>Setelan › Google › Iklan</em>.</li>
   </ul>
-
-  <h2>6. Berbagi dengan pihak ketiga</h2>
-  <p>Kami tidak menjual data pribadi Anda. Data hanya diproses oleh penyedia layanan yang dibutuhkan aplikasi, yaitu Google AdMob untuk iklan dan Google Sign-In untuk login akun opsional <span class="ph">[tambahkan lainnya jika dipakai, mis. Firebase Crashlytics atau Analytics]</span>. Data juga dapat diungkapkan bila diwajibkan oleh hukum atau perintah pihak berwenang.</p>
 
   <h2>7. Keamanan</h2>
-  <p>Data usaha disimpan di perangkat Anda, dan sebagian data sesi serta konfigurasi disimpan dengan enkripsi. Tidak ada metode penyimpanan yang sepenuhnya aman. Kami menyarankan Anda memakai kunci layar, memperbarui aplikasi, dan membuat cadangan data secara berkala. Kehilangan atau kerusakan perangkat dapat menyebabkan data lokal hilang bila tidak ada cadangan.</p>
+  <p>Gunakan kunci layar untuk melindungi data di perangkat. Tidak ada metode penyimpanan yang sepenuhnya aman.</p>
 
-  <h2>8. Penyimpanan dan penghapusan data</h2>
+  <h2>8. Hak Anda</h2>
+  <p>Sesuai UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Anda berhak meminta informasi, akses, perbaikan, atau penghapusan data pribadi, serta menarik persetujuan. Ajukan lewat kontak di bawah.</p>
+
+  <h2>9. Anak-anak</h2>
+  <p>Aplikasi ini tidak ditujukan khusus bagi anak di bawah 13 tahun.</p>
+
+  <h2>10. Perubahan kebijakan</h2>
+  <p>Kebijakan ini dapat diperbarui. Tanggal pembaruan terbaru selalu tercantum di bagian atas.</p>
+
+  <h2>11. Hubungi kami</h2>
   <ul>
-    <li>Data lokal tersimpan selama aplikasi terpasang.</li>
-    <li>Menghapus aplikasi atau memilih <em>Setelan › Aplikasi › Kasir100 › Penyimpanan › Hapus data</em> akan menghapus data lokal tersebut.</li>
-    <li>Data yang sudah Anda ekspor atau bagikan ke aplikasi lain tidak ikut terhapus.</li>
-    <li>Data akun Google yang tersimpan di sistem kami dihapus lewat permintaan hapus akun (lihat bagian 2).</li>
-    <li>Data iklan yang dipegang Google diatur oleh kebijakan dan pengaturan akun Google Anda.</li>
-  </ul>
-
-  <h2>9. Hak Anda</h2>
-  <p>Sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Anda berhak meminta informasi tentang pemrosesan data, mengakses, memperbaiki, atau meminta penghapusan data pribadi Anda yang kami pegang, serta menarik persetujuan. Ajukan permintaan lewat kontak di bawah.</p>
-
-  <h2>10. Pelanggan Anda</h2>
-  <p>Jika Anda menyimpan data pelanggan (nama, nomor telepon, riwayat belanja) di aplikasi, Andalah yang bertanggung jawab atas data tersebut dan wajib memakainya sesuai hukum yang berlaku.</p>
-
-  <h2>11. Anak-anak</h2>
-  <p>Aplikasi ini ditujukan untuk pelaku usaha dan tidak ditujukan bagi anak di bawah 18 tahun. Kami tidak dengan sengaja mengumpulkan data pribadi anak. Jika Anda mengetahui hal itu terjadi, hubungi kami agar dapat kami tindaklanjuti.</p>
-
-  <h2>12. Perubahan kebijakan</h2>
-  <p>Kami dapat memperbarui kebijakan ini, misalnya ketika layanan iklan atau fitur berubah. Tanggal pembaruan terbaru selalu tercantum di bagian atas halaman. Perubahan penting akan diumumkan di aplikasi atau di halaman toko aplikasi.</p>
-
-  <h2>13. Hubungi kami</h2>
-  <p>Pertanyaan atau permintaan terkait privasi dapat dikirim ke:</p>
-  <ul>
-    <li>Email: skenystudio@gmail.com</li>
+    <li>Email: <a href="mailto:skenystudio@gmail.com">skenystudio@gmail.com</a></li>
     <li>Pengembang: Skeny Studio</li>
     <li>Alamat: Banyumas, Jawa Tengah, Indonesia</li>
   </ul>
-
   <footer>© 2026 Skeny Studio. Hak cipta dilindungi.</footer>
 </main>
 </body>
